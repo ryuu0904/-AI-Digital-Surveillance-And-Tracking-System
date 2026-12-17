@@ -1,0 +1,57 @@
+# Python environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Next.js and Node.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# Databases and personal data
+*.db
+*.db.*
+*.sqlite
+*.sqlite3
+captured_faces/
+chroma_db/
+
+# Vector database files
+chroma.sqlite3
+data_level0.bin
+header.bin
+length.bin
+link_lists.bin
+
+# Generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local handoff and temporary test files
+/HANDOFF.md
+/package-lock.json
+/test_video_crop.jpg
